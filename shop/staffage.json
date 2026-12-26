@@ -1,0 +1,124 @@
+{
+ "pakete": [
+  {
+   "id": "kueche",
+   "titel": "Küche",
+   "titel_en": "Kitchen",
+   "text": "49 Geräte und Möbel für Großküchen, Kantinen und Restaurants, jedes als 3D-Block, Grundriss und zwei Ansichten. In echten Maßen (Meter), sauber auf Ebenen, mit einer kleinen Beispiel-Küche.",
+   "text_en": "49 appliances and fittings for commercial kitchens, canteens and restaurants, each as a 3D block, plan and two elevations. Real-world sizes in metres, cleanly layered, with a small example kitchen.",
+   "beschreibung": "49 Geräte und Möbel für Großküchen, Kantinen und Restaurants, jedes als 3D-Block, Grundriss und zwei Ansichten. In echten Maßen (Meter), sauber auf Ebenen, mit einer kleinen Beispiel-Küche.",
+   "beschreibung_en": "49 appliances and fittings for commercial kitchens, canteens and restaurants, each as a 3D block, plan and two elevations. Real-world sizes in metres, cleanly layered, with a small example kitchen.",
+   "objekte": 49,
+   "anzahl": 49,
+   "formate": [
+    ".3dm",
+    ".dwg"
+   ],
+   "rhino": "Rhino 7, 8 und 9",
+   "groesse_mb": 5.8,
+   "preis": 12,
+   "bild": "img/staffage/kueche_01_titel.jpg",
+   "bilder": [
+    "img/staffage/kueche_01_titel.jpg",
+    "img/staffage/kueche_02_uebersicht_3d.jpg",
+    "img/staffage/kueche_03_grundriss.jpg",
+    "img/staffage/kueche_04_nah.jpg",
+    "img/staffage/kueche_05_ansichten.jpg",
+    "img/staffage/kueche_06_beispiel_grundriss.jpg"
+   ],
+   "lizenz": "Für eigene Projekte, auch Wettbewerbe, Uni und Kundenarbeiten. Die Dateien selbst nicht weitergeben oder weiterverkaufen.",
+   "lizenz_en": "For your own projects, including competitions, university and client work. Do not pass on or resell the files themselves.",
+   "status": "bald"
+  },
+  {
+   "id": "cafe",
+   "titel": "Café",
+   "titel_en": "Café",
+   "text": "40 Teile für Café, Mensa und Kantine: Ausgabetheken, Kasse, Getränke, Spender, Rückgabe, Tischgruppen und Gedeck. Jedes als 3D-Block, Grundriss und zwei Ansichten. In echten Maßen (Meter), sauber auf Ebenen, mit einem Beispiel-Café.",
+   "text_en": "40 pieces for cafés, canteens and cafeterias: serving counters, till, drinks, dispensers, tray return, table groups and tableware. Each as a 3D block, plan and two elevations. Real-world sizes in metres, cleanly layered, with an example café.",
+   "beschreibung": "40 Teile für Café, Mensa und Kantine: Ausgabetheken, Kasse, Getränke, Spender, Rückgabe, Tischgruppen und Gedeck. Jedes als 3D-Block, Grundriss und zwei Ansichten. In echten Maßen (Meter), sauber auf Ebenen, mit einem Beispiel-Café.",
+   "beschreibung_en": "40 pieces for cafés, canteens and cafeterias: serving counters, till, drinks, dispensers, tray return, table groups and tableware. Each as a 3D block, plan and two elevations. Real-world sizes in metres, cleanly layered, with an example café.",
+   "objekte": 40,
+   "anzahl": 40,
+   "formate": [
+    ".3dm",
+    ".dwg"
+   ],
+   "rhino": "Rhino 7, 8 und 9",
+   "groesse_mb": 7.1,
+   "preis": 12,
+   "bild": "img/staffage/cafe_01_titel.jpg",
+   "bilder": [
+    "img/staffage/cafe_01_titel.jpg",
+    "img/staffage/cafe_02_uebersicht_3d.jpg",
+    "img/staffage/cafe_03_grundriss.jpg",
+    "img/staffage/cafe_04_nah.jpg",
+    "img/staffage/cafe_05_ansichten.jpg",
+    "img/staffage/cafe_06_beispiel_grundriss.jpg"
+   ],
+   "lizenz": "Für eigene Projekte, auch Wettbewerbe, Uni und Kundenarbeiten. Die Dateien selbst nicht weitergeben oder weiterverkaufen.",
+   "lizenz_en": "For your own projects, including competitions, university and client work. Do not pass on or resell the files themselves.",
+   "status": "bald"
+  },
+  {
+   "id": "bad",
+   "titel": "Bad und WC",
+   "titel_en": "Bathroom and WC",
+   "text": "40 Teile für Bad, WC-Anlage und barrierefreie Planung: WCs, Urinale, Kabinen, Waschtische, Duschen, Wannen, Griffe und die Bewegungsflächen nach DIN 18040 als Planungshilfe. Jedes als 3D-Block, Grundriss und zwei Ansichten. In echten Maßen (Meter), Wandobjekte schon in der richtigen Höhe, mit drei Beispielräumen.",
+   "text_en": "40 pieces for bathrooms, public toilets and accessible design: WCs, urinals, cubicles, basins, showers, baths, grab rails and DIN 18040 clear floor spaces as a planning aid. Each as a 3D block, plan and two elevations. Real-world sizes in metres, wall-hung items at the right height, with three example rooms.",
+   "beschreibung": "40 Teile für Bad, WC-Anlage und barrierefreie Planung: WCs, Urinale, Kabinen, Waschtische, Duschen, Wannen, Griffe und die Bewegungsflächen nach DIN 18040 als Planungshilfe. Jedes als 3D-Block, Grundriss und zwei Ansichten. In echten Maßen (Meter), Wandobjekte schon in der richtigen Höhe, mit drei Beispielräumen.",
+   "beschreibung_en": "40 pieces for bathrooms, public toilets and accessible design: WCs, urinals, cubicles, basins, showers, baths, grab rails and DIN 18040 clear floor spaces as a planning aid. Each as a 3D block, plan and two elevations. Real-world sizes in metres, wall-hung items at the right height, with three example rooms.",
+   "objekte": 40,
+   "anzahl": 40,
+   "formate": [
+    ".3dm",
+    ".dwg"
+   ],
+   "rhino": "Rhino 7, 8 und 9",
+   "groesse_mb": 10.6,
+   "preis": 12,
+   "bild": "img/staffage/bad_01_titel.jpg",
+   "bilder": [
+    "img/staffage/bad_01_titel.jpg",
+    "img/staffage/bad_02_uebersicht_3d.jpg",
+    "img/staffage/bad_03_grundriss.jpg",
+    "img/staffage/bad_04_nah.jpg",
+    "img/staffage/bad_05_ansichten.jpg",
+    "img/staffage/bad_06_beispiel_grundriss.jpg"
+   ],
+   "lizenz": "Für eigene Projekte, auch Wettbewerbe, Uni und Kundenarbeiten. Die Dateien selbst nicht weitergeben oder weiterverkaufen.",
+   "lizenz_en": "For your own projects, including competitions, university and client work. Do not pass on or resell the files themselves.",
+   "status": "bald"
+  },
+  {
+   "id": "wohnen",
+   "titel": "Wohnen",
+   "titel_en": "Home",
+   "text": "40 Teile für Wohnung und Küche: Betten, Sofas, Esstische, Küchen, Schränke, Garderobe und die Bewegungsflächen am Bett nach DIN 18040 als Planungshilfe. Jedes als 3D-Block, Grundriss und zwei Ansichten. In echten Maßen (Meter), mit einer Beispielwohnung (3 Zimmer, 76 m²).",
+   "text_en": "40 pieces for flats and kitchens: beds, sofas, dining tables, kitchens, wardrobes, a coat rack and the DIN 18040 clear floor spaces beside the bed as a planning aid. Each as a 3D block, plan and two elevations. Real-world sizes in metres, with an example flat (two bedrooms, 76 m²).",
+   "beschreibung": "40 Teile für Wohnung und Küche: Betten, Sofas, Esstische, Küchen, Schränke, Garderobe und die Bewegungsflächen am Bett nach DIN 18040 als Planungshilfe. Jedes als 3D-Block, Grundriss und zwei Ansichten. In echten Maßen (Meter), mit einer Beispielwohnung (3 Zimmer, 76 m²).",
+   "beschreibung_en": "40 pieces for flats and kitchens: beds, sofas, dining tables, kitchens, wardrobes, a coat rack and the DIN 18040 clear floor spaces beside the bed as a planning aid. Each as a 3D block, plan and two elevations. Real-world sizes in metres, with an example flat (two bedrooms, 76 m²).",
+   "objekte": 40,
+   "anzahl": 40,
+   "formate": [
+    ".3dm",
+    ".dwg"
+   ],
+   "rhino": "Rhino 7, 8 und 9",
+   "groesse_mb": 15.0,
+   "preis": 12,
+   "bild": "img/staffage/wohnen_01_titel.jpg",
+   "bilder": [
+    "img/staffage/wohnen_01_titel.jpg",
+    "img/staffage/wohnen_02_uebersicht_3d.jpg",
+    "img/staffage/wohnen_03_grundriss.jpg",
+    "img/staffage/wohnen_04_nah.jpg",
+    "img/staffage/wohnen_05_ansichten.jpg",
+    "img/staffage/wohnen_06_beispiel_grundriss.jpg"
+   ],
+   "lizenz": "Für eigene Projekte, auch Wettbewerbe, Uni und Kundenarbeiten. Die Dateien selbst nicht weitergeben oder weiterverkaufen.",
+   "lizenz_en": "For your own projects, including competitions, university and client work. Do not pass on or resell the files themselves.",
+   "status": "bald"
+  }
+ ]
+}
