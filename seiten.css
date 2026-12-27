@@ -7,6 +7,8 @@ img{display:block;max-width:100%;height:auto}
 .oben{display:flex;justify-content:space-between;align-items:flex-start;padding:calc(var(--pad) + env(safe-area-inset-top)) var(--pad) 0}
 .logo{margin:-6px;padding:6px;line-height:1;color:var(--ink)}
 .logo svg{display:block;height:34px;width:auto}
+.marke{display:flex;align-items:center;gap:16px;min-height:38px}
+.nm{font-size:13px;letter-spacing:.02em;line-height:1;color:var(--ink)}
 .vsw{display:flex;padding:0 4px;border:1px solid var(--line);border-radius:var(--r-frame);font-size:13px;line-height:1;color:var(--mute)}
 .vsw a{padding:11px 10px 12px;transition:color var(--d2) ease}
 main{display:flex;flex-direction:column;align-items:center;gap:clamp(28px,5vw,72px);padding:clamp(16px,3vw,40px) var(--pad) clamp(40px,6vw,80px)}
@@ -96,3 +98,16 @@ figcaption.u span:last-child{flex:none;color:var(--edge)}
  .weiter .nach{padding-left:12px}.weiter .vor{padding-right:12px}
  .fuss{flex-direction:column}
 }
+
+.profil .ab p{font-size:clamp(16px,1.25vw,18px);line-height:1.6}
+.profil .st{width:100%;list-style:none}
+.profil .st li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 24px;padding:16px 0;border-bottom:1px solid var(--line)}
+.profil .st li:first-child{padding-top:0}
+.profil .st b{font-size:clamp(16px,1.25vw,18px);font-weight:500;letter-spacing:-.01em}
+.profil .st small{grid-column:1/-1;font-size:14.5px;color:var(--mute)}
+.profil .st .rn{padding-top:5px}
+.profil .sheet{grid-template-columns:repeat(4,minmax(0,1fr))}
+.liste.profil .tx h2{margin:0;padding:0;border:0}
+.profil .kz+.tx{margin-top:0}
+.profil .kon{align-items:flex-start;display:flex;flex-wrap:wrap;gap:12px}
+@media(max-width:700px){.nm{display:none}.vsw a{padding-left:7px;padding-right:7px}.profil .sheet{grid-template-columns:1fr 1fr}}
