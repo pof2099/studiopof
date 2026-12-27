@@ -36,6 +36,8 @@ html[data-theme=light]{color-scheme:light;
   --mark:#e2261a;--mark-ink:#fff;
   --red:#c8321f;--green:#23804a;--amber:#a8650e;--blue:#2f5fd2;--bad:#c8321f;
   --sh1:none;--sh2:0 24px 64px rgba(0,0,0,.16)}
+/* Hell oder dunkel nach der Einstellung des Geräts */
+@media(prefers-color-scheme:light){:root:not([data-theme]){color-scheme:light;--bg:#f4f4f1;--bg1:#eeeeea;--card:#fff;--card2:#fafaf8;--raise:#ecebe6;--hover:rgba(0,0,0,.045);--line:#dedcd6;--line2:#c9c7c0;--ink:#121212;--ink2:#3a3a37;--mute:#64635e;--faint:#77746c;--edge:#6f6c64;--mark:#e2261a;--mark-ink:#fff;--red:#c8321f;--green:#23804a;--amber:#a8650e;--blue:#2f5fd2;--bad:#c8321f;--sh2:0 24px 64px rgba(0,0,0,.16)}}
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 15px/1.45 var(--ui);letter-spacing:-.006em;-webkit-font-smoothing:antialiased;font-feature-settings:"ss01","cv11";overflow-wrap:break-word;accent-color:var(--ink)}
 h1,h2,h3,h4{margin:0;color:var(--ink);line-height:1.15}

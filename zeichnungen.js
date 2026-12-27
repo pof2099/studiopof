@@ -16,7 +16,7 @@ const B=[
  ['Gewächshaus','Greenhouse',2023,2400,1573,57,'Blick in ein Gewächshaus mit Luftwurzeln und einer Palme vor der Glaswand.','View into a greenhouse with aerial roots and a palm tree in front of the glass wall.'],
  ['Teufelsmauer','Teufelsmauer',2022,2698,1428,50,'Blick zwischen Felsen hindurch auf eine Stadt und bewaldete Hügel.','View between rocks onto a town and wooded hills.']
 ];
-const nr=i=>String(i+1).padStart(2,'0'),REIHE=i=>`t/zeichnungen/${nr(i)}.webp`,KLEIN=i=>`t/zeichnungen/k${nr(i)}.webp`,ORIGINAL=i=>`img/zeichnungen/${nr(i)}.webp`;
+const nr=i=>String(i+1).padStart(2,'0'),REIHE=i=>`img/zeichnungen/${nr(i)}.webp`,KLEIN=i=>`t/zeichnungen/k${nr(i)}.webp`,ORIGINAL=i=>`img/zeichnungen/${nr(i)}.webp`;
 const EN=()=>document.documentElement.lang==='en',ruhe=matchMedia('(prefers-reduced-motion: reduce)');
 const zwei=(d,e)=>d===e?d:`<span lang="de">${d}</span><span lang="en">${e}</span>`;
 const zeile=i=>`<span class="rn">${nr(i)}</span><span class="tt">${zwei(B[i][0],B[i][1])}</span><span class="rn">${B[i][2]}</span>`;
@@ -27,23 +27,25 @@ const setze=(ort,src,gilt=()=>true)=>{const g=new Image();g.alt='';g.draggable=f
     for(const a of [...ort.children])a.animate({opacity:0},{duration:t,fill:'forwards'}).finished.then(()=>a.remove(),()=>{});
     ort.append(g);g.animate({opacity:[0,1]},{duration:t,easing:'ease'})})};
 
-const LINIE=`url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1600' height='12' viewBox='0 0 1600 12'%3E%3Cpath d='M0 7.3L20 7.5L40 6.4L60 6.3L80 6.2L100 6.5L120 6.7L140 5.9L160 6.4L180 7.0L200 7.2L220 7.2L240 5.9L260 5.7L280 5.8L300 5.1L320 4.7L340 3.9L360 4.4L380 5.5L400 5.5L420 5.8L440 5.6L460 6.2L480 6.9L500 6.0L520 5.6L540 5.5L560 5.9L580 6.8L600 6.3L620 6.5L640 7.3L660 7.6L680 8.0L700 6.9L720 6.2L740 6.3L760 5.7L780 5.6L800 4.7L820 4.5L840 5.6L860 5.7L880 5.8L900 5.5L920 5.3L940 6.1L960 5.6L980 5.0L1000 4.8L1020 4.8L1040 6.1L1060 6.3L1080 6.2L1100 6.9L1120 7.3L1140 8.1L1160 7.6L1180 6.5L1200 6.5L1220 6.2L1240 6.4L1260 5.8L1280 5.1L1300 6.0L1320 6.4L1340 6.5L1360 6.1L1380 5.2L1400 5.7L1420 5.5L1440 4.7L1460 4.4L1480 4.0L1500 5.1L1520 5.8L1540 5.7L1560 6.3L1580 6.4L1600 7.3' fill='none' stroke='%23f2f2ef' stroke-width='1.8' stroke-linejoin='round'/%3E%3C/svg%3E")`;
 const CSS=`
 .zei{--sv:1vh;--boden:25;--g:1;--luecke:7vw;--links:9vw;position:fixed;inset:0;overflow:hidden;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
 @supports(height:1svh){.zei{--sv:1svh}}
 /* --u: Höhe eines Prozents. In flachen Fenstern so viel kleiner, dass auch das höchste Blatt (67) unter dem Umschalter bleibt */
-.zei .band{--u:min(var(--g)*var(--sv),((100 - var(--boden))*var(--sv) - var(--pad) - env(safe-area-inset-top) - 46px)/67);position:absolute;inset:0;overflow-x:auto;overflow-y:hidden;overscroll-behavior:none;touch-action:pan-x;scrollbar-width:none;cursor:grab}
+.zei .band{--u:min(var(--g)*var(--sv),((100 - var(--boden))*var(--sv) - var(--pad) - env(safe-area-inset-top) - 46px - 2*clamp(12px,1.7vw,28px))/67);position:absolute;inset:0;overflow-x:auto;overflow-y:hidden;overscroll-behavior:none;touch-action:pan-x;scrollbar-width:none;cursor:grab}
 .zei .band::-webkit-scrollbar{display:none}
 .zei .zieht{cursor:grabbing}.zei .zieht *{pointer-events:none}
 .zei .spur{position:relative;display:flex;align-items:flex-end;gap:var(--luecke);width:max-content;height:100%;padding:0 9vw calc(var(--boden)*var(--sv)) var(--links)}
-.zei .spur::after{content:"";position:absolute;left:0;right:0;bottom:calc(var(--boden)*var(--sv) - 5px);height:12px;background:${LINIE} repeat-x;pointer-events:none}
 .zei figure{flex:none;display:grid;justify-items:start}
 .zei figure button{display:grid;height:calc(var(--h)*var(--u));width:calc(var(--h)*var(--u)*var(--b)/var(--bh));cursor:zoom-in;transition:none}
 .zei figure button:active{transform:none}
 .zei figure img,.lupe .bl img{grid-area:1/1;width:100%;height:100%;max-width:none;pointer-events:none}
-.zei .k{opacity:.55}
+/* Jedes Blatt ist weißes Papier mit schwarzer Tusche, hell wie dunkel. Der Papierrand ist ein Schatten, er verschiebt nichts */
+.zei figure button{--rd:clamp(12px,1.7vw,28px);background:#fff;box-shadow:0 0 0 var(--rd) #fff,0 0 0 calc(var(--rd) + 1px) var(--line)}
+.zei .k{filter:brightness(0)}
+@media(prefers-color-scheme:light){.zei .mini img{filter:brightness(0)}}
+.zei .k{opacity:.45}
 .zei .zeile,.lupe .zeile{display:flex;align-items:baseline;gap:12px;white-space:nowrap}
-.zei figcaption{height:0;margin:22px 0 -22px}
+.zei figcaption{height:0;margin:calc(clamp(12px,1.7vw,28px) + 16px) 0 -40px}
 /* Der Titel steht am linken Rand des Blatts. Ist das Blatt breiter als das Fenster (Handy), geht er mit, bis es zu Ende ist. */
 .zei .breit figcaption{position:sticky;left:var(--links)}
 .zeile .tt{font-size:14.5px;font-weight:500;letter-spacing:-.01em;line-height:1.3}
@@ -51,16 +53,16 @@ const CSS=`
 .zei .mini::before{content:"";position:absolute;inset:-14px 0}
 .zei .mini div{position:absolute;inset:0;border-bottom:1px solid var(--ink)}
 .zei .mini div:first-child{opacity:.3}
-.zei .mini img{position:absolute;bottom:0;max-width:none;pointer-events:none}
+.zei .mini img{background:none;position:absolute;bottom:0;max-width:none;pointer-events:none}
 /* Der eine Auftritt: die Stadt taucht von links aus der Nacht auf */
 .zei .nacht{position:absolute;inset:0 auto 0 0;width:140vw;pointer-events:none;background:linear-gradient(90deg,transparent,var(--bg) 40vw);animation:zeiAuf 1.7s cubic-bezier(.35,0,.25,1) both paused}
 .zei .nacht.los{animation-play-state:running}
 @keyframes zeiAuf{from{transform:translateX(-40vw)}to{transform:translateX(100vw)}}
-@media(max-width:760px){.zei{--boden:23;--g:.86;--luecke:15vw;--links:7vw}.zei figcaption{margin:18px 0 -18px}}
+@media(max-width:760px){.zei{--boden:23;--g:.86;--luecke:15vw;--links:7vw}.zei figcaption{margin:28px 0 -28px}}
 @media(max-height:520px){.zei{--boden:30;--g:.92}}
 /* Licht an: das Original auf Papier. Farben des Abzugs, wie html[data-theme=light] in pof.css */
-.lupe{--bg:#f4f4f1;--ink:#121212;--edge:#77746c;position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;padding:0;border:0;background:var(--bg);color:var(--ink);overflow:hidden;overscroll-behavior:none;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;cursor:zoom-in;outline:none}
-.lupe::backdrop{background:#f4f4f1}
+.lupe{--bg:#fff;--ink:#121212;--edge:#77746c;position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;padding:0;border:0;background:var(--bg);color:var(--ink);overflow:hidden;overscroll-behavior:none;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;cursor:zoom-in;outline:none}
+.lupe::backdrop{background:#fff}
 .lupe.nah{cursor:grab}.lupe.nah:active{cursor:grabbing}
 .lupe .bl{position:absolute;left:0;top:0;display:grid;transform-origin:0 0;will-change:transform}
 .lupe .vor{filter:brightness(0)}

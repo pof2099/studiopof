@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>pof – Seite nicht gefunden</title>
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#0a0a0a">
+<meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme:dark)"><meta name="theme-color" content="#f4f4f1" media="(prefers-color-scheme:light)">
 <script>
 (function(){var p=location.pathname,t=p.replace(/^\/pof_board(?=\/|$)/,'').replace(/index\.html$/,'').replace(/\.html$/,'').replace(/\/+$/,'').toLowerCase(),
  n=t.split('/').pop(),z=/^\/(store|shop)$/.test(t)?'/shop/':/^(\/store|\/shop)?\/(links|impressum|datenschutz|agb|widerruf|bewertung)$/.test(t)?'/'+n+'/':t===''||t==='/web'||t==='/home'?'/':'';
@@ -24,7 +24,7 @@ main{flex:1;display:flex;flex-direction:column;justify-content:center;align-item
 .film figure{flex:none;width:var(--b);margin:0}
 .film img,.film i{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:var(--r-frame)}
 .film img{opacity:.5}
-.film i{border:1px solid var(--line2);background:#050505}
+.film i{border:1px solid var(--line2);background:var(--card)}
 .film figcaption{display:flex;justify-content:space-between;margin-top:9px;font:400 10.5px/1.2 var(--rand);letter-spacing:.02em;color:var(--faint);font-variant-numeric:tabular-nums}
 .film .leer figcaption{color:var(--ink)}
 .satz{text-align:center;padding:0 24px}

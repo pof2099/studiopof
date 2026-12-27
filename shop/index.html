@@ -10,7 +10,7 @@
 <link rel="canonical" href="https://studiopof.de/shop/"><meta name="robots" content="max-image-preview:large"><meta property="og:url" content="https://studiopof.de/shop/"><meta property="og:site_name" content="pof"><link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <meta name="description" content="Fotografien von Peer Otto Friedrich (pof) als Fine-Art-Prints und Staffage für Rhino. Der Shop ist noch eine Vorschau.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2317150f'/%3E%3Ctext x='16' y='22' font-family='Georgia' font-style='italic' font-size='15' fill='%23fff' text-anchor='middle'%3Ep%3C/text%3E%3C/svg%3E">
-<meta name="theme-color" content="#0a0a0a">
+<meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme:dark)"><meta name="theme-color" content="#f4f4f1" media="(prefers-color-scheme:light)">
 <link rel="stylesheet" href="../pof.css" data-pof-css>
 <style>.foot .legal a{color:inherit;text-decoration:underline;text-underline-offset:3px}
 .card .neu{position:absolute;top:10px;left:10px;background:#0a0a0a;color:#f2f2ef;font:400 10.5px/1.4 var(--rand);letter-spacing:.02em;padding:3px 8px;border-radius:var(--r-frame,3px)}
@@ -245,7 +245,8 @@ body:has(#view-prints:not(.on)) .hero{display:none}
 <script src="sprache.js"></script>
 <style id="pof-kb">:root{--bg:#0a0a0a;--card:#161616;--card2:#1d1d1d;--ink:#f2f2ef;--ink2:#cfcfca;--mute:#8e8e89;--faint:#6f6e69;--line:#262626;--line2:#353535;--edge:#9a978f;--mark:#ffd21a;--mark-ink:#0a0a0a;--accent:#f2f2ef;
   --ui:"Geist",-apple-system,BlinkMacSystemFont,system-ui,sans-serif;--serif:var(--ui);--hand:var(--ui);--sh:none;--r:var(--r-frame,3px);
-  --leucht:#f4f4f1;color-scheme:dark}
+  --leucht:#f4f4f1;--glas:rgba(10,10,10,.9);color-scheme:dark}
+@media(prefers-color-scheme:light){:root{--bg:#f4f4f1;--card:#fff;--card2:#fafaf8;--ink:#121212;--ink2:#3a3a37;--mute:#64635e;--faint:#77746c;--line:#dedcd6;--line2:#c9c7c0;--edge:#6f6c64;--mark:#e2261a;--mark-ink:#fff;--accent:#121212;--glas:rgba(244,244,241,.9);color-scheme:light}}
 body{background:var(--bg);color:var(--ink);font-family:var(--ui)}
 h1,h2,h3{font-family:var(--ui);font-weight:600;letter-spacing:-.03em}
 ::selection{background:var(--ink);color:var(--bg)}
@@ -253,7 +254,7 @@ h1,h2,h3{font-family:var(--ui);font-weight:600;letter-spacing:-.03em}
 .pvinfo .price,.cfoot .row span:last-child,.cfoot .row b,.citem>div:last-child,.obk em,.obtag,.card .neu,.steps .s::before,.zlogos span,#langB{
   font-family:var(--rand);font-weight:400;letter-spacing:.02em;font-variant-numeric:tabular-nums}
 .banner{background:var(--bg);color:var(--edge);border-bottom:1px solid var(--line);font-size:10.5px;padding:8px 16px}
-.bar{min-height:56px;padding:0 var(--gap);background:rgba(10,10,10,.9);border-bottom:1px solid var(--line);gap:20px}
+.bar{min-height:56px;padding:0 var(--gap);background:var(--glas);border-bottom:1px solid var(--line);gap:20px}
 .logo{font-family:var(--ui);font-weight:300;font-size:34px;letter-spacing:-.04em;transform:none;text-decoration:none;color:var(--ink)}
 .bar .nav{gap:2px;align-self:stretch}
 .bar .nav .t{position:relative;display:flex;align-items:center;padding:0 12px;border-radius:0;color:var(--mute);font-size:14px;font-weight:500;background:none}
@@ -310,7 +311,7 @@ h1,h2,h3{font-family:var(--ui);font-weight:600;letter-spacing:-.03em}
 .rou{align-items:flex-end;padding-top:4px}
 .rou .print{counter-increment:none}
 .rou .print .ph{height:clamp(240px,52vh,500px);max-height:none;display:flex;align-items:flex-end;justify-content:center;border-radius:0;background:transparent;box-shadow:none;overflow:visible}
-.rou .print img{max-height:100%;max-width:100%;border-radius:var(--r-frame);box-shadow:none;outline:1px solid rgba(255,255,255,.06);outline-offset:-1px}
+.rou .print img{max-height:100%;max-width:100%;border-radius:var(--r-frame);box-shadow:none;outline:1px solid var(--line);outline-offset:-1px}
 .rou .print .cap{display:grid;grid-template-columns:auto 1fr auto;align-items:baseline;gap:12px;padding:12px 0 0;margin-top:12px;border-top:1px solid var(--line)}
 .rou .print .cap::before{padding-top:0;color:var(--edge)}
 .rou .print .cap .t{font-size:15px;font-weight:500;letter-spacing:-.01em}
@@ -357,7 +358,7 @@ h1,h2,h3{font-family:var(--ui);font-weight:600;letter-spacing:-.03em}
 .obw textarea{background:var(--bg);border-color:var(--line2);color:var(--ink)}
 .obt{font-size:15px;font-weight:600;margin:32px 0 12px}
 .obf{border-color:var(--line2);background:transparent;border-radius:var(--r-pill);min-height:36px}
-.obf i{border-color:rgba(255,255,255,.18)}
+.obf i{border-color:var(--line2)}
 .obf.on{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink)}
 .obk b{font-size:16px;font-weight:600}
 .obk em{font-size:15px;font-weight:400;margin:6px 0 10px;color:var(--ink)}
@@ -385,7 +386,7 @@ h1,h2,h3{font-family:var(--ui);font-weight:600;letter-spacing:-.03em}
 .foot .legal a{color:var(--mute);text-decoration-color:var(--line2)}
 @media(hover:hover) and (pointer:fine){.foot .legal a:hover{color:var(--ink)}}
 .pv{background:var(--bg)}
-.pvh{min-height:56px;padding:10px var(--gap);background:rgba(10,10,10,.9);border-color:var(--line)}
+.pvh{min-height:56px;padding:10px var(--gap);background:var(--glas);border-color:var(--line)}
 .pvh button{height:36px;padding:0 14px;border:1px solid var(--line2);background:transparent;color:var(--ink);border-radius:var(--r-pill);font-size:14px}
 .pvimg{background:var(--card);border:1px solid var(--line);border-radius:var(--r-frame)}
 .pvimg.vase{background:var(--leucht)}
@@ -399,7 +400,7 @@ h1,h2,h3{font-family:var(--ui);font-weight:600;letter-spacing:-.03em}
 .chip{min-height:36px;padding:6px 13px;border:1px solid var(--line2);border-radius:var(--r-ctl);background:transparent;color:var(--ink2);font-size:13.5px}
 .chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 @media(hover:hover) and (pointer:fine){.chip[aria-pressed=false]:hover{border-color:var(--ink2);color:var(--ink)}}
-.sw{border-color:rgba(255,255,255,.22);width:18px;height:18px;margin-right:7px}
+.sw{border-color:var(--line2);width:18px;height:18px;margin-right:7px}
 .rooms button,.arb{min-height:36px;border:1px solid var(--line2);border-radius:var(--r-ctl);background:transparent;color:var(--ink2);font-size:13px}
 .rooms button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .qty{height:44px;border:1px solid var(--line2);border-radius:var(--r-pill);background:transparent}
@@ -409,7 +410,7 @@ h1,h2,h3{font-family:var(--ui);font-weight:600;letter-spacing:-.03em}
 .buy .addbig{height:44px;padding:0 20px}
 .spec{border-color:var(--line);font-size:13.5px}
 .spec dt{color:var(--mute)}
-.cart::before{background:rgba(0,0,0,.6)}
+.cart::before{background:rgba(0,0,0,.45)}
 .cart .panel{background:var(--bg);border-color:var(--line);box-shadow:none;transition:transform var(--d3) var(--ease)}
 .cart .ch{min-height:56px;padding:0 20px}
 .cart .ch h3{font-size:17px;font-weight:600;letter-spacing:-.02em}
